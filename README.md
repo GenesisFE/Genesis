@@ -16,8 +16,7 @@ You can access my scripts via the ``loadstring`` folder above, it has all the cu
 
 ## Features
 
-- Hat reanimation using ``FDless`` reanimate by MyWorld continued by rqz
-- Permadeath / Looprespawn Hybrid (via settings or flinging with permadeath)
+- Hat reanimation using ``FDless`` reanimate by rqz, originally by MyWorld
 - QOL settings to change how the scripts work on the loadstring
 - Variety of converts with optimization as the core focus
 
@@ -37,11 +36,11 @@ Converts of other creators' scripts and third-party assets remain the property o
 
 ## Credits
 
-- ``rqz`` Owner, scripter, media producer
+- ``@rqz`` Owner, scripter, media producer
 - ``MyWorld`` original creator of FDless reanimate
 - ``RejectCharacterDeletions`` not doing shit
 
 ## Socials
 
 - **Youtube:** https://www.youtube.com/channel/UC1-1EmuWIW9svGZBe70J8bA/ (GENESIS-FE)
-- **Discord:** ``@rqz``
+- **Discord:** https://discord.com/invite/aEZpBEHgMT
