@@ -28,9 +28,7 @@ You can access my scripts via the ``loadstring`` folder above, it has all the cu
 ---
 
 ## License
-Everything in this repository by rqz with contributions from MyWorld is licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE). You may use, copy, modify and share it, but you must keep the copyright notice with it.
-Please also credit rqz (GENESIS FE) and MyWorld in your credits section and change log when you use code from here.
-Converts of other creators' scripts and third-party assets remain the property of their original creators.
+Everything in this repository by rqz, with contributions from MyWorld, is licensed under the PolyForm Noncommercial License 1.0.0 with additional credit terms (see LICENSE). You may use, copy, modify and share it for noncommercial purposes, as long as you keep the license (or its link) and the Required Notice lines with it, and credit rqz (GENESIS FE) and MyWorld in your credits section and change log when you use code from here. Converts of other creators' scripts and third-party assets are excluded and remain the property of their original creators (see Exclusions in LICENSE).
 
 ---
 
